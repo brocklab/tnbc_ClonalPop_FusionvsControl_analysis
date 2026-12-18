@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="894.875937pt" height="471.730406pt" viewBox="0 0 894.875937 471.730406" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T17:15:31.842139</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 471.730406 
+L 894.875937 471.730406 
+L 894.875937 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 53.854375 114.768 
+L 794.734375 114.768 
+L 794.734375 73.188 
+L 53.854375 73.188 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p1d5ab0555e)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAUAAAA6CAYAAADImuAfAAABqUlEQVR4nO3Yuw3CUAAEQT4BLdC3e6IQEkuECMshboCYZ3lnwosu3vO6fL6nHbq+59EXAA7ndbv/3KfH889PAADYg8voAwAAAMAYogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFEbR8cJczDbUaMAAAAASUVORK5CYII=" id="image889890bc7a" transform="scale(1 -1) translate(0 -41.76)" x="53.854375" y="-73.008" width="740.88" height="41.76"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="text_1">
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(7.2 90.750937)">Control</text>
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(34.515 103.426312)">C1</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 53.854375 114.768 
+L 53.854375 73.188 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 794.734375 114.768 
+L 794.734375 73.188 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 53.854375 114.768 
+L 794.734375 114.768 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 53.854375 73.188 
+L 794.734375 73.188 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 53.854375 158.427 
+L 794.734375 158.427 
+L 794.734375 116.847 
+L 53.854375 116.847 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p66d8cc84fd)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAUAAAA6CAYAAADImuAfAAABrklEQVR4nO3YIQ7CAAAEQSAhQTR8ni/1H30BCBIEoqG+oAthZ+Sp07u/3h+v3crwvK0nAP7ANJ8/7pdx2vgJAABbG07Ht+3whR8AAADADxAFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIWgCEhApzwL/0twAAAABJRU5ErkJggg==" id="image4459617750" transform="scale(1 -1) translate(0 -41.76)" x="53.854375" y="-116.667" width="740.88" height="41.76"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="text_2">
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(7.2 134.409937)">Control</text>
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(34.515 147.085312)">C3</text>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 53.854375 158.427 
+L 53.854375 116.847 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 794.734375 158.427 
+L 794.734375 116.847 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 53.854375 158.427 
+L 794.734375 158.427 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 53.854375 116.847 
+L 794.734375 116.847 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_12">
+    <path d="M 53.854375 202.086 
+L 794.734375 202.086 
+L 794.734375 160.506 
+L 53.854375 160.506 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pe102e83f19)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAUAAAA6CAYAAADImuAfAAABqElEQVR4nO3YsQ3CQAAEQb8roRQKc+AOqYGUDsBCpgByHmlnwosu3vF83M9lsvF+zb4AkLDfjtkXAACYZLtevrb19zcAAACAfyAKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQ9QFOWglVC+CFgwAAAABJRU5ErkJggg==" id="image8332d0e3ed" transform="scale(1 -1) translate(0 -41.76)" x="53.854375" y="-160.326" width="740.88" height="41.76"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6">
+    <g id="text_3">
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(7.2 178.068937)">Control</text>
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(34.515 190.744312)">C4</text>
+    </g>
+   </g>
+   <g id="patch_13">
+    <path d="M 53.854375 202.086 
+L 53.854375 160.506 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 794.734375 202.086 
+L 794.734375 160.506 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 53.854375 202.086 
+L 794.734375 202.086 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 53.854375 160.506 
+L 794.734375 160.506 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_17">
+    <path d="M 53.854375 245.745 
+L 794.734375 245.745 
+L 794.734375 204.165 
+L 53.854375 204.165 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p6429365895)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAUAAAA6CAYAAADImuAfAAABrklEQVR4nO3YIQ4CQRAAQW75Aa/nR7yCBI89goPzBEeOFV0lR8yM7uX5WN+HHYz1vsdaAH5wfZ2+zs+X238f+XAcy9T7AABVY/YDAAAAwByiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAURvGFApm8ChTnAAAAABJRU5ErkJggg==" id="image263b9a70c7" transform="scale(1 -1) translate(0 -41.76)" x="53.854375" y="-203.985" width="740.88" height="41.76"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8">
+    <g id="text_4">
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(7.2 221.727937)">Control</text>
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(34.515 234.403312)">C5</text>
+    </g>
+   </g>
+   <g id="patch_18">
+    <path d="M 53.854375 245.745 
+L 53.854375 204.165 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 794.734375 245.745 
+L 794.734375 204.165 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 53.854375 245.745 
+L 794.734375 245.745 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 53.854375 204.165 
+L 794.734375 204.165 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_22">
+    <path d="M 53.854375 289.404 
+L 794.734375 289.404 
+L 794.734375 247.824 
+L 53.854375 247.824 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p29ca872961)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAUAAAA6CAYAAADImuAfAAABsklEQVR4nO3YsQnCABRFUZUUFjqGs2QzwaUyiWBllwUEQWvROhHuOeVv/qvv9jHfXxsAEm7Pw8/7ZbouvOTTcT+s+h8AoOA8nr5uuxV2AAAAAH9AFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIOoNwqsJUrhhJK8AAAAASUVORK5CYII=" id="image6eb8f5ffdd" transform="scale(1 -1) translate(0 -41.76)" x="53.854375" y="-247.644" width="740.88" height="41.76"/>
+   </g>
+   <g id="matplotlib.axis_9"/>
+   <g id="matplotlib.axis_10">
+    <g id="text_5">
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(7.2 265.386937)">Control</text>
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(34.515 278.062312)">C6</text>
+    </g>
+   </g>
+   <g id="patch_23">
+    <path d="M 53.854375 289.404 
+L 53.854375 247.824 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 794.734375 289.404 
+L 794.734375 247.824 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 53.854375 289.404 
+L 794.734375 289.404 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 53.854375 247.824 
+L 794.734375 247.824 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_27">
+    <path d="M 53.854375 333.063 
+L 794.734375 333.063 
+L 794.734375 291.483 
+L 53.854375 291.483 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p41d9f5db13)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAUAAAA6CAYAAADImuAfAAABrElEQVR4nO3YoQ3CABRFUWAlRmATEibqJMzQ1LMGC2Cpb4JCfHHPkU89fc+3Zf2eDp7363EC4E+v92f6wk+PZZu+AADAgMv0AQAAAGCGKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQNQOMgkIvjfmHmMAAAAASUVORK5CYII=" id="image5e939add63" transform="scale(1 -1) translate(0 -41.76)" x="53.854375" y="-291.303" width="740.88" height="41.76"/>
+   </g>
+   <g id="matplotlib.axis_11"/>
+   <g id="matplotlib.axis_12">
+    <g id="text_6">
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(7.2 309.045937)">Control</text>
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'" transform="translate(34.515 321.721312)">C8</text>
+    </g>
+   </g>
+   <g id="patch_28">
+    <path d="M 53.854375 333.063 
+L 53.854375 291.483 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 794.734375 333.063 
+L 794.734375 291.483 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 53.854375 333.063 
+L 794.734375 333.063 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 53.854375 291.483 
+L 794.734375 291.483 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_32">
+    <path d="M 53.854375 376.722 
+L 794.734375 376.722 
+L 794.734375 335.142 
+L 53.854375 335.142 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p5c934125b4)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAUAAAA6CAYAAADImuAfAAABqklEQVR4nO3YsQ2CYBRGUWUAl3BxJnIJExNCLC2ocAHqH5J7Tvma99X3vq3v/TbI9PuOegXAgeXxPLzPr8/gJQAAXMF09gAAAADgHKIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRf7XmCYyoKepxAAAAAElFTkSuQmCC" id="image72de0aa60c" transform="scale(1 -1) translate(0 -41.76)" x="53.854375" y="-334.962" width="740.88" height="41.76"/>
+   </g>
+   <g id="matplotlib.axis_13"/>
+   <g id="matplotlib.axis_14">
+    <g id="text_7">
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'; fill: #ff8c00" transform="translate(10.53 352.704937)">Fusion</text>
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'; fill: #ff8c00" transform="translate(19.175625 365.380312)">C1C4</text>
+    </g>
+   </g>
+   <g id="patch_33">
+    <path d="M 53.854375 376.722 
+L 53.854375 335.142 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 794.734375 376.722 
+L 794.734375 335.142 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 53.854375 376.722 
+L 794.734375 376.722 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 53.854375 335.142 
+L 794.734375 335.142 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="patch_37">
+    <path d="M 53.854375 420.381 
+L 794.734375 420.381 
+L 794.734375 378.801 
+L 53.854375 378.801 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p71977a5131)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAUAAAA6CAYAAADImuAfAAABwklEQVR4nO3YIRJBARSGUSQSRTW2axuKqAr2YAGqGRtQJDYgKM8z850T79zw5296uNxek5FtV4uxJ8Cg7o/n2BO+tlnOx57AgHbn68f7aX/88RIAAIYyX66//p0NuAMAAAD4Y6IAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRogAAAABEiQIAAAAQJQoAAABAlCgAAAAAUaIAAAAARIkCAAAAECUKAAAAQJQoAAAAAFGiAAAAAESJAgAAABAlCgAAAECUKAAAAABRbwIPC2RSxvK4AAAAAElFTkSuQmCC" id="imageccfea59254" transform="scale(1 -1) translate(0 -41.76)" x="53.854375" y="-378.621" width="740.88" height="41.76"/>
+   </g>
+   <g id="matplotlib.axis_15"/>
+   <g id="matplotlib.axis_16">
+    <g id="text_8">
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'; fill: #ff8c00" transform="translate(10.53 396.363937)">Fusion</text>
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'; fill: #ff8c00" transform="translate(19.175625 409.039312)">C5C3</text>
+    </g>
+   </g>
+   <g id="patch_38">
+    <path d="M 53.854375 420.381 
+L 53.854375 378.801 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 794.734375 420.381 
+L 794.734375 378.801 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 53.854375 420.381 
+L 794.734375 420.381 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 53.854375 378.801 
+L 794.734375 378.801 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_9">
+   <g id="patch_42">
+    <path d="M 53.854375 464.04 
+L 794.734375 464.04 
+L 794.734375 422.46 
+L 53.854375 422.46 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pe182dc8a31)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAUAAAA6CAYAAADImuAfAAABqklEQVR4nO3YsRGCAAAEQaRsA5sgIXbGFmzAxAawB6rQFkhgGG83/uDju1yfn+8AwN95Levm7ftx3/EJAABHmubb5u244w8AAADgxEQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACiRAEAAACIEgUAAAAgShQAAACAKFEAAAAAokQBAAAAiBIFAAAAIEoUAAAAgChRAAAAAKJEAQAAAIgSBQAAACBKFAAAAIAoUQAAAACifg7lCbJgM7wpAAAAAElFTkSuQmCC" id="image4773b21c52" transform="scale(1 -1) translate(0 -41.76)" x="53.854375" y="-422.28" width="740.88" height="41.76"/>
+   </g>
+   <g id="matplotlib.axis_17"/>
+   <g id="matplotlib.axis_18">
+    <g id="text_9">
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'; fill: #ff8c00" transform="translate(10.53 440.022937)">Fusion</text>
+     <text font-family="'Arial'" font-size="12px" font-weight="700" style="font-weight: 700; font-size: 12px; font-family: 'Arial'; fill: #ff8c00" transform="translate(19.175625 452.698312)">C6C8</text>
+    </g>
+   </g>
+   <g id="patch_43">
+    <path d="M 53.854375 464.04 
+L 53.854375 422.46 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 794.734375 464.04 
+L 794.734375 422.46 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 53.854375 464.04 
+L 794.734375 464.04 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 53.854375 422.46 
+L 794.734375 422.46 
+" style="fill: none; stroke: #ff8c00; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_10">
+   <g id="patch_47">
+    <path d="M 814.894375 458.964 
+L 840.094375 458.964 
+L 840.094375 73.188 
+L 814.894375 73.188 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAACMAAAIYCAYAAADn+1UeAAADO0lEQVR4nO3cwZXbSBBEQYKs9Ucurf82ENwbV4f+Z9YhwoJ6iexCY0aa658//34eSzx/PcDf5nq+fj3Dl2SKZIpkyrJkXpI5mqfOnDlNRTJl1TBzPffMs2eShwI3yRTJFJerojNFMsWFvOhMkUyRTFk1jMdUJFNcO4vOFMkUyZR5Pq9fz/C1K5lLMmdzXZI5cprKqmEc7SKZMk9L70xnimSKF2WZa9E4i0Zx7WxOU7GBi2TKqmFcO4sCF8kUL8riclVcyIvTVGzgYs8Up6k4TWXVMPPymM4kUyRTJFMkU2Ykc6YzRTJlXv6H6ZnOFMmUVcN4TGVefj5zpjNFMsWFvOhMkUyRTJFMkUxZNYzHVCRTJFMkUyRTfPgX/wS3zGtPMMuS8Y95gj1T7JmyahhLr1h6xdEuTlPRmeIjruhMsWeKzhR7pmz6tfauZFYN41u7WHplXovGWTSKzjR7puhMsWeKzpRZFMyyZJ6PPdHsSkZnwqphfFEWBS6WXtGZYs+UWRTMsmRcyIM9U2bTNJtm8RfA0qphvCiLpVcsvWLpFXumuJAXnSn2TNGZYs8UH/5l1TAu5GWuz+fXM3ztSubxuX89w9euZC7JnOlMmYc9c6YzxZ4pOlMkUyRTVg0zj9tjOvI6KI52ce0sOlPsmaIzRTJFMsWeKe7AZdUwLlfF0iuWXtGZIpkyj/v96xm+diXzcYU405kimTKft2SOVg3ju6k42mU+kjlzmorOFHumOE3F5ao4TUUyxYd/WTWMAhfJFEe76EyRTHHtLD5VitNU/EikeGuX+bwlc7RqGI+pONpFZ4pkytwu5Gf2THGaimSK01Tm1pkzp6msGsZjKpZe0ZkimTK303SmM8Xvm4p3U3GaimTKqmF8URZLrzjaZT5vf3DgyJ4p87l15mhup+nMBi42cHGaitNUVg0ztxflmaVXXDuLzhTJFKep+Igrrp3FtbPYwMVpKquG8buDosDF0itelMVpKk5TmdsfRT+bt2TOZtFhWpfMnmi2JfPrEf63KplVwyhwUeCiM0VnimSK01R0puhM0ZmiM2XVMApcFLjMnp+Pb0tGZ4I9U3Sm6EzRmaIzRWeKzpRVw/wHKwpPwqqFMn8AAAAASUVORK5CYII=" id="imageb6cc13284a" transform="scale(1 -1) translate(0 -385.92)" x="815.04" y="-72.72" width="25.2" height="385.92"/>
+   <g id="matplotlib.axis_19"/>
+   <g id="matplotlib.axis_20">
+    <g id="ytick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mde9358b40c" d="M 0 0 
+L 3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mde9358b40c" x="840.094375" y="458.964" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text font-family="'Arial'" font-size="10px" text-anchor="start" style="font-size: 10px; font-family: 'Arial'; text-anchor: start" x="847.094375" y="462.542906" transform="rotate(-0 847.094375 462.542906)">−1.00</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mde9358b40c" x="840.094375" y="410.742" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text font-family="'Arial'" font-size="10px" text-anchor="start" style="font-size: 10px; font-family: 'Arial'; text-anchor: start" x="847.094375" y="414.320906" transform="rotate(-0 847.094375 414.320906)">−0.75</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mde9358b40c" x="840.094375" y="362.52" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text font-family="'Arial'" font-size="10px" text-anchor="start" style="font-size: 10px; font-family: 'Arial'; text-anchor: start" x="847.094375" y="366.098906" transform="rotate(-0 847.094375 366.098906)">−0.50</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mde9358b40c" x="840.094375" y="314.298" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text font-family="'Arial'" font-size="10px" text-anchor="start" style="font-size: 10px; font-family: 'Arial'; text-anchor: start" x="847.094375" y="317.876906" transform="rotate(-0 847.094375 317.876906)">−0.25</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mde9358b40c" x="840.094375" y="266.076" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text font-family="'Arial'" font-size="10px" text-anchor="start" style="font-size: 10px; font-family: 'Arial'; text-anchor: start" x="847.094375" y="269.654906" transform="rotate(-0 847.094375 269.654906)">0.00</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mde9358b40c" x="840.094375" y="217.854" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text font-family="'Arial'" font-size="10px" text-anchor="start" style="font-size: 10px; font-family: 'Arial'; text-anchor: start" x="847.094375" y="221.432906" transform="rotate(-0 847.094375 221.432906)">0.25</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mde9358b40c" x="840.094375" y="169.632" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text font-family="'Arial'" font-size="10px" text-anchor="start" style="font-size: 10px; font-family: 'Arial'; text-anchor: start" x="847.094375" y="173.210906" transform="rotate(-0 847.094375 173.210906)">0.50</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mde9358b40c" x="840.094375" y="121.41" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text font-family="'Arial'" font-size="10px" text-anchor="start" style="font-size: 10px; font-family: 'Arial'; text-anchor: start" x="847.094375" y="124.988906" transform="rotate(-0 847.094375 124.988906)">0.75</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mde9358b40c" x="840.094375" y="73.188" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text font-family="'Arial'" font-size="10px" text-anchor="start" style="font-size: 10px; font-family: 'Arial'; text-anchor: start" x="847.094375" y="76.766906" transform="rotate(-0 847.094375 76.766906)">1.00</text>
+     </g>
+    </g>
+    <g id="text_19">
+     <!-- log$_2$ ratio -->
+     <g transform="translate(885.035938 290.316) rotate(-90)">
+      <text>
+       <tspan x="0" y="-0.40625" style="font-size: 12px; font-family: 'Arial'">l</tspan>
+       <tspan x="2.666016" y="-0.40625" style="font-size: 12px; font-family: 'Arial'">o</tspan>
+       <tspan x="9.339844" y="-0.40625" style="font-size: 12px; font-family: 'Arial'">g</tspan>
+       <tspan x="21.800977" y="-0.40625" style="font-size: 12px; font-family: 'Arial'"> </tspan>
+       <tspan x="25.134961" y="-0.40625" style="font-size: 12px; font-family: 'Arial'">r</tspan>
+       <tspan x="29.131055" y="-0.40625" style="font-size: 12px; font-family: 'Arial'">a</tspan>
+       <tspan x="35.804883" y="-0.40625" style="font-size: 12px; font-family: 'Arial'">t</tspan>
+       <tspan x="39.138867" y="-0.40625" style="font-size: 12px; font-family: 'Arial'">i</tspan>
+       <tspan x="41.804883" y="-0.40625" style="font-size: 12px; font-family: 'Arial'">o</tspan>
+       <tspan x="16.128516" y="1.5625" style="font-size: 8.4px; font-family: 'DejaVu Sans'">2</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+   <g id="patch_48">
+    <path d="M 814.894375 458.964 
+L 827.494375 458.964 
+L 840.094375 458.964 
+L 840.094375 73.188 
+L 827.494375 73.188 
+L 814.894375 73.188 
+L 814.894375 458.964 
+z
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="text_20">
+   <!-- Chromosome X: log$_2$ ratio -->
+   <g transform="translate(357.274375 15.96)">
+    <text>
+     <tspan x="0" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">C</tspan>
+     <tspan x="8.666016" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">h</tspan>
+     <tspan x="15.996094" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">r</tspan>
+     <tspan x="20.666016" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">o</tspan>
+     <tspan x="27.996094" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">m</tspan>
+     <tspan x="38.666016" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">o</tspan>
+     <tspan x="45.996094" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">s</tspan>
+     <tspan x="52.669922" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">o</tspan>
+     <tspan x="60" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">m</tspan>
+     <tspan x="70.669922" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">e</tspan>
+     <tspan x="77.34375" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'"> </tspan>
+     <tspan x="80.677734" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">X</tspan>
+     <tspan x="88.681641" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">:</tspan>
+     <tspan x="92.677734" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'"> </tspan>
+     <tspan x="96.011719" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">l</tspan>
+     <tspan x="99.345703" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">o</tspan>
+     <tspan x="106.675781" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">g</tspan>
+     <tspan x="119.793164" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'"> </tspan>
+     <tspan x="123.127148" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">r</tspan>
+     <tspan x="127.79707" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">a</tspan>
+     <tspan x="134.470898" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">t</tspan>
+     <tspan x="138.466992" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">i</tspan>
+     <tspan x="141.800977" y="-0.265625" style="font-weight: 700; font-size: 12px; font-family: 'Arial'">o</tspan>
+     <tspan x="114.120703" y="1.703125" style="font-size: 8.4px; font-family: 'DejaVu Sans'">2</tspan>
+    </text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1d5ab0555e">
+   <rect x="53.854375" y="73.188" width="740.88" height="41.58"/>
+  </clipPath>
+  <clipPath id="p66d8cc84fd">
+   <rect x="53.854375" y="116.847" width="740.88" height="41.58"/>
+  </clipPath>
+  <clipPath id="pe102e83f19">
+   <rect x="53.854375" y="160.506" width="740.88" height="41.58"/>
+  </clipPath>
+  <clipPath id="p6429365895">
+   <rect x="53.854375" y="204.165" width="740.88" height="41.58"/>
+  </clipPath>
+  <clipPath id="p29ca872961">
+   <rect x="53.854375" y="247.824" width="740.88" height="41.58"/>
+  </clipPath>
+  <clipPath id="p41d9f5db13">
+   <rect x="53.854375" y="291.483" width="740.88" height="41.58"/>
+  </clipPath>
+  <clipPath id="p5c934125b4">
+   <rect x="53.854375" y="335.142" width="740.88" height="41.58"/>
+  </clipPath>
+  <clipPath id="p71977a5131">
+   <rect x="53.854375" y="378.801" width="740.88" height="41.58"/>
+  </clipPath>
+  <clipPath id="pe182dc8a31">
+   <rect x="53.854375" y="422.46" width="740.88" height="41.58"/>
+  </clipPath>
+ </defs>
+</svg>

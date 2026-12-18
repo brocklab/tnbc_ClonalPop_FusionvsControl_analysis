@@ -1,0 +1,2 @@
+n_segments	total_bp	weighted_MAE_log2	weighted_mean_signed_log2_residual	weighted_MAE_copy_equiv
+161	2445000000	0.0739809534792688	-0.04135920848937404	0.2895612682566462

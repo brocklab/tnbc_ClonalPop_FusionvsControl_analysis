@@ -1,0 +1,7 @@
+Metric	Group1	Group2	t_stat	p_value	p_adj	sig
+FGA	Fusion clones	Control clones	3.353	0.0596	0.0596	+
+TAI	Fusion clones	Control clones	-0.6237	0.5591	0.5591	ns
+mTAI	Fusion clones	Control clones	1.6905	0.172	0.172	ns
+BPC	Fusion clones	Control clones	0.4053	0.698	0.698	ns
+CNA_Score	Fusion clones	Control clones	-0.5884	0.5762	0.5762	ns
+BaseSegs	Fusion clones	Control clones	3.353	0.0596	0.0596	+

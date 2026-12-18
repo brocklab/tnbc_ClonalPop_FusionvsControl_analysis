@@ -1,3 +1,0 @@
-residual	n_segments	median_log2_residual	Statistic	P_value	note
-raw (before offset)	164	0.04401858642136264	4240.0	3.3867327667530715e-05	
-centered (after offset)	164	0.0004168577877249602	5896.0	0.1536370541776414	

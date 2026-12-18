@@ -1,2 +1,0 @@
-n_segments	total_bp	weighted_MAE_log2	weighted_mean_signed_log2_residual	weighted_MAE_copy_equiv	threshold_mode	anchor_ploidy	gain_threshold_log2	loss_threshold_log2	offset_applied	implied_fusion_DNA_fraction_of_additive
-165	2561000000	0.07593704830665317	-0.03417880331901329	0.2972698149788788	per_fusion	6	0.11103131238874364	-0.12029423371771211	0.029999999999956728	0.9794202975869563

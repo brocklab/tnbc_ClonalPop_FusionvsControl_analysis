@@ -1,2 +1,0 @@
-offset_applied	offset_method	offset_mode_estimate	offset_median_estimate	offset_peak2_position	offset_peak2_relative_height	offset_ambiguous	n_segments_used	implied_fusion_DNA_fraction_of_additive	integer_match_n_bins	integer_match_fraction_of_bins	integer_match_median_log2_residual_raw	offset_implied_by_believed_ploidy
--4.263256414560601e-14	mode	-4.263256414560601e-14	0.000872650138285381			False	189	1.0000000000000295	4145	0.808464989272479	0.0003703226619386362	0.0
